@@ -86,14 +86,13 @@ export default function Footer() {
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 type-caption text-muted-foreground/70">
             <p>
-              Made by{' '}
               <a
-                href="https://wulfsage.com"
+                href="https://owenfisher.co"
                 target="_blank"
                 rel="noopener"
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >
-                wulfsage
+                Made by Owen
                 <span className="sr-only"> (opens in new tab)</span>
               </a>
             </p>
