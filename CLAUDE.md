@@ -635,7 +635,8 @@ regardless.
   the private repo in the cutover. `.gitignore` already blocks most of these paths.
 - New fields in the `Council` interface must be mirrored in
   `src/data/councils-fixtures/sample-councils.ts` so fixture mode stays buildable.
-- Never reference `hello@owenfisher.co` or `owenfisher.co` on the site
+- Never put Owen's email address on the site. The footer's "Made by Owen" link to
+  `owenfisher.co` stays on every page (Owen, 16 Dec 2026)
   (memory entry `civaccount_positioning`).
 - Treat the aggregation as proprietary: do not propose re-adding bulk download,
   Hugging Face Datasets submission, or Common Crawl dataset index submission.
